@@ -4,35 +4,34 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f2f0e9" />
-    <meta name="description" content="A considered digital partner for businesses ready to make their next move. Brand, websites and digital experiences, made to work." />
-    <meta property="og:title" content="FORMA — Digital, with direction." />
-    <meta property="og:description" content="Independent thinking. Thoughtful design. Digital work that moves businesses forward." />
+    <meta name="description" content="A considered website concept for an independent digital studio, exploring strategy, brand identity and digital experiences." />
+    <meta property="og:title" content="FORMA — Digital studio website concept" />
+    <meta property="og:description" content="An editorial website concept with considered typography, responsive layouts and purposeful interactions." />
     <meta property="og:type" content="website" />
-    <title>FORMA® — Digital, with direction.</title>
+    <meta property="og:url" content="https://business-website-concept.vercel.app/" />
+    <link rel="canonical" href="https://business-website-concept.vercel.app/" />
+    <title>FORMA — Digital studio website concept</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/styles.css" />
-    <script type="application/ld+json">
-      {"@context":"https://schema.org","@type":"ProfessionalService","name":"FORMA Digital Studio","description":"Independent digital studio working across brand, websites and digital experiences.","areaServed":"Worldwide","serviceType":["Website design and development","Brand identity","Digital experiences","Digital strategy"]}
-    </script>
   </head>
   <body>
     <div class="grain" aria-hidden="true"></div>
     <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Forma home">FORMA<span>®</span></a>
-      <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Forma concept home">FORMA</a>
+      <nav class="desktop-nav" id="primary-navigation" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#work">Selected work</a>
         <a href="#about">Studio</a>
         <a href="#contact">Contact <span class="nav-arrow">↗</span></a>
       </nav>
       <a class="header-cta" href="#contact">Start a project <span>↗</span></a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false"><i></i><i></i></button>
     </header>
     <main id="top">
       <section class="hero section-pad">
-        <div class="hero-meta mono"><span>INDEPENDENT DIGITAL STUDIO</span><span>STRATEGY · DESIGN · DEVELOPMENT</span></div>
+        <div class="hero-meta mono"><span>INDEPENDENT DIGITAL STUDIO CONCEPT</span><span>STRATEGY · DESIGN · DEVELOPMENT</span></div>
         <div class="hero-title-wrap">
           <h1>Make your<br><span class="outline-word">next move</span><span class="period">.</span></h1>
           <div class="hero-orbit" aria-hidden="true">
@@ -43,7 +42,7 @@
         <div class="hero-bottom">
           <p class="hero-intro">We turn ambitious ideas into clear, confident digital experiences. Thoughtful by design. Built to move business forward.</p>
           <a class="round-link" href="#work" aria-label="Explore selected work"><span>SCROLL TO<br>EXPLORE</span><b>↓</b></a>
-          <div class="hero-index mono"><span>01 / 04</span><span>GOOD WORK<br>STARTS HERE.</span></div>
+          <div class="hero-index mono"><span>01 / 05</span><span>GOOD WORK<br>STARTS HERE.</span></div>
         </div>
         <div class="hero-marquee" aria-hidden="true"><div class="marquee-track"><span>CLARITY IN EVERY PIXEL <b>✳</b> PURPOSE IN EVERY DETAIL <b>✳</b> DIGITAL WITH DIRECTION <b>✳</b>&nbsp;</span><span>CLARITY IN EVERY PIXEL <b>✳</b> PURPOSE IN EVERY DETAIL <b>✳</b> DIGITAL WITH DIRECTION <b>✳</b>&nbsp;</span></div></div>
       </section>
@@ -105,19 +104,23 @@
       </section>
       <section class="contact-section section-pad" id="contact">
         <div class="section-kicker mono"><span>05 — YOUR NEXT MOVE</span><span>LET'S TALK</span></div>
-        <div class="contact-head"><h2>Have a good<br>one in <em>mind?</em></h2><div class="contact-aside"><span class="contact-star">✳</span><p>Tell us what you're working on. A first conversation is a good place to start, no polished brief required.</p><a href="mailto:hello@forma.studio" class="email-link">hello@forma.studio <span>↗</span></a></div></div>
+        <div class="contact-head"><h2>Have a good<br>one in <em>mind?</em></h2><div class="contact-aside"><span class="contact-star">✳</span><p>Tell us what you're working on. A first conversation is a good place to start, no polished brief required.</p><span class="email-link">ENQUIRY FORM PREVIEW <span>↗</span></span></div></div>
         <form class="contact-form" id="contact-form">
           <div class="form-row"><label for="name">YOUR NAME</label><input id="name" name="name" autocomplete="name" placeholder="What should we call you?" required></div>
           <div class="form-row"><label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required></div>
           <div class="form-row"><label for="project">A LITTLE ABOUT THE PROJECT</label><textarea id="project" name="project" rows="2" placeholder="A sentence or two is plenty..." required></textarea></div>
-          <div class="form-submit"><p class="mono">NO PRESSURE. JUST A CONVERSATION.</p><button type="submit">Send an enquiry <span>↗</span></button></div>
+          <div class="form-submit"><p class="mono">DEMO MODE. NO MESSAGE IS SENT.</p><button type="submit">Preview enquiry <span>↗</span></button></div>
           <p class="form-feedback" role="status" aria-live="polite"></p>
+          <div class="form-preview" id="form-preview" hidden>
+            <div class="form-preview-head"><p class="mono">ENQUIRY PREVIEW</p><button class="preview-copy" id="copy-enquiry" type="button">Copy details <span>↗</span></button></div>
+            <pre id="form-preview-content"></pre>
+          </div>
         </form>
       </section>
     </main>
     <footer class="site-footer">
-      <div class="footer-top"><a class="wordmark footer-wordmark" href="#top">FORMA<span>®</span></a><p>Independent thinking.<br>Digital with direction.</p><a class="back-top mono" href="#top">BACK TO TOP ↑</a></div>
-      <div class="footer-bottom mono"><span>© <span id="year"></span> FORMA DIGITAL STUDIO</span><span>MADE WITH INTENT, EVERYWHERE.</span><span>PRIVACY · GOOD PRACTICE</span></div>
+      <div class="footer-top"><a class="wordmark footer-wordmark" href="#top">FORMA</a><p>Independent thinking.<br>Digital with direction.</p><a class="back-top mono" href="#top">BACK TO TOP ↑</a></div>
+      <div class="footer-bottom mono"><span>© <span id="year"></span> FORMA DIGITAL STUDIO</span><span>ILLUSTRATIVE CONCEPT WORK ONLY.</span><span>FRONT-END DEMONSTRATION</span></div>
     </footer>
     <script src="/script.js"></script>
   </body>
